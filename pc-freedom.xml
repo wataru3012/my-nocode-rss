@@ -6,12 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 00:18:59 +0000</lastBuildDate>
-    <item>
-      <title>Solus とは？Ubuntu 系でも Arch 系でもない、デスクトップ重視の独立系 Linux</title>
-      <link>https://pc-freedom.net/basic/what-is-solus/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/basic/what-is-solus/</guid>
-    </item>
+    <lastBuildDate>Sat, 28 Nov 2026 22:39:30 +0000</lastBuildDate>
     <item>
       <title>Alpine Linux とは？軽さの奥にある、もうひとつの Linux の作り方</title>
       <link>https://pc-freedom.net/basic/what-is-alpine-linux/</link>
@@ -126,6 +121,11 @@
       <title>Haiku OS はどこまで使える？BeOS の系譜を追い続けてきた実機検証と評価</title>
       <link>https://pc-freedom.net/os/haiku-os-review/</link>
       <guid isPermaLink="false">https://pc-freedom.net/os/haiku-os-review/</guid>
+    </item>
+    <item>
+      <title>Proxmox VE とは？ 余った PC を仮想化サーバーにして、いろいろな Linux を試してみた</title>
+      <link>https://pc-freedom.net/review/proxmox-ve-guide/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/review/proxmox-ve-guide/</guid>
     </item>
     <item>
       <title>【ライブ実録】Tiny Core Linux をいじってみた。インストールは一瞬、日本語化は手ごわかった</title>
