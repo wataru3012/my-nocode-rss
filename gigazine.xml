@@ -6,22 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 28 Nov 2026 22:40:33 +0000</lastBuildDate>
-    <item>
-      <title>「Kindle」2026年最新モデルをじっくり使ってみたレビュー、進化した使い心地はどのようなものか？</title>
-      <link>https://gigazine.net/news/20261107-kindle-2026-review/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261107-kindle-2026-review/</guid>
-    </item>
-    <item>
-      <title>AI画像を検出できるブラウザ拡張機能「Pangram AI Detection」を実際に使って本当に検出できるのか試してみた</title>
-      <link>https://gigazine.net/news/20261108-pangram-image-ai-image-detection/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261108-pangram-image-ai-image-detection/</guid>
-    </item>
-    <item>
-      <title>無料で高速・暗号化・重複排除対応のバックアップができる「rustic」</title>
-      <link>https://gigazine.net/news/20261108-rustic/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261108-rustic/</guid>
-    </item>
+    <lastBuildDate>Sun, 29 Nov 2026 22:58:58 +0000</lastBuildDate>
     <item>
       <title>個人情報を守りきるブラウザゲーム「個人情報漏洩のお知らせ」をプレイしてみた、同名楽曲が流れる中で大量のエラーが警告を消し続ける</title>
       <link>https://gigazine.net/news/20261108-leakgame/</link>
@@ -206,6 +191,21 @@
       <title>組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」</title>
       <link>https://gigazine.net/news/20261128-pc-deal-check/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261128-pc-deal-check/</guid>
+    </item>
+    <item>
+      <title>無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応</title>
+      <link>https://gigazine.net/news/20261129-spotatui/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261129-spotatui/</guid>
+    </item>
+    <item>
+      <title>無料でお得なミニPCを自動的に発見できる「Mini PC Finder」</title>
+      <link>https://gigazine.net/news/20261129-mini-pc-finder/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261129-mini-pc-finder/</guid>
+    </item>
+    <item>
+      <title>Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー</title>
+      <link>https://gigazine.net/news/20261129-google-pixel-tag/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261129-google-pixel-tag/</guid>
     </item>
   </channel>
 </rss>
