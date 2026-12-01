@@ -6,22 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 22:58:58 +0000</lastBuildDate>
-    <item>
-      <title>個人情報を守りきるブラウザゲーム「個人情報漏洩のお知らせ」をプレイしてみた、同名楽曲が流れる中で大量のエラーが警告を消し続ける</title>
-      <link>https://gigazine.net/news/20261108-leakgame/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261108-leakgame/</guid>
-    </item>
-    <item>
-      <title>【期間限定最大75％オフ】YouTubeなどの動画サイト1000以上からダウンロードできる「VideoProc Converter AI」と簡単に低解像度から自然に4K高画質化できる「Aiarty Video Enhancer」を使ってみたよレビュー</title>
-      <link>https://gigazine.net/news/20261109-videoproc-converter-ai-aiarty-video-enhancer/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261109-videoproc-converter-ai-aiarty-video-enhancer/</guid>
-    </item>
-    <item>
-      <title>誰でも簡単にWindowsやMacで広告ブロックできる「AdGuard 広告ブロッカー」のインストールと使い方、ブラウザだけでなくアプリやスタートメニューに出る広告までまとめて削除</title>
-      <link>https://gigazine.net/news/20261110-adguard-windows-mac/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261110-adguard-windows-mac/</guid>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 07:28:39 +0000</lastBuildDate>
     <item>
       <title>「XBOX史上最小」の超小型ワイヤレスコントローラー「XBOX Nano コントローラー」を使ってみた、手のひらサイズでゲームは快適に遊べるのか？</title>
       <link>https://gigazine.net/news/20261110-microsoft-xbox-nano-controller/</link>
@@ -206,6 +191,21 @@
       <title>Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー</title>
       <link>https://gigazine.net/news/20261129-google-pixel-tag/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261129-google-pixel-tag/</guid>
+    </item>
+    <item>
+      <title>写真も名画もAIアートも紙のような質感で飾れるコードレス電子ペーパー額縁「SwitchBot AIアートキャンバス2」で生活を彩ってみた</title>
+      <link>https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261130-switchbot-ai-art-canvas-2/</guid>
+    </item>
+    <item>
+      <title>独自のキャラクターや誰かが公開している3Dモデルをデスクトップに召喚できる「VRM Mate」レビュー、「Desktop Mate」と同じようにモーションやアラームもアリ</title>
+      <link>https://gigazine.net/news/20261130-vrm-mate/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261130-vrm-mate/</guid>
+    </item>
+    <item>
+      <title>無料でデジタル文書の電子署名ができる「DocuSeal」、最大100MBのPDF・DOCX・XLSX・画像形式に対応して署名ワークフローを自動化しセルフホスト可能</title>
+      <link>https://gigazine.net/news/20261130-docuseal/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261130-docuseal/</guid>
     </item>
   </channel>
 </rss>

@@ -6,22 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 29 Nov 2026 22:57:45 +0000</lastBuildDate>
-    <item>
-      <title>iPad miniが実質フルモデルチェンジ、電子書籍の読み心地はどう変わった？</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/ebook/2155694.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/ebook/2155694.html</guid>
-    </item>
-    <item>
-      <title>MINIX、Ryzen AI 9 HX 470やベイパーチャンバー搭載のミニPC</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2155896.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2155896.html</guid>
-    </item>
-    <item>
-      <title>メモリ48GBで26万円台のミニPC「T5 Max」でローカルAIエージェントを動かしてみた</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2155899.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2155899.html</guid>
-    </item>
+    <lastBuildDate>Tue, 01 Dec 2026 07:27:32 +0000</lastBuildDate>
     <item>
       <title>4年前の愛機と比べて驚いた、12.2型「mouse X2」の速さ</title>
       <link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2156077.html</link>
@@ -256,6 +241,21 @@
       <title>15万円で君も令和のビジネスパーソンだ！ AI時代のPCの不満を解決する「THIRDWAVE Notebook MA4」【動画】</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/special/2159508.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2159508.html</guid>
+    </item>
+    <item>
+      <title>新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid>
+    </item>
+    <item>
+      <title>ユニットコム、GeForce RTXシリーズ2基搭載のワークステーション</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2160867.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2160867.html</guid>
+    </item>
+    <item>
+      <title>マウス、デュアルGPUでVRAM 64GBのローカルAI向けPC。価格は約180万円</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2160856.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2160856.html</guid>
     </item>
   </channel>
 </rss>
