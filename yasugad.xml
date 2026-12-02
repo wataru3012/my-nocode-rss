@@ -6,12 +6,7 @@
     <description>格安ガジェットブログ</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 07:27:06 +0000</lastBuildDate>
-    <item>
-      <title>遊戯王 マスターデュエル 2026年2月の評価</title>
-      <link>https://yasugad.hatenablog.com/entry/2026/02/27/190000</link>
-      <guid isPermaLink="false">https://yasugad.hatenablog.com/entry/2026/02/27/190000</guid>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 14:15:12 +0000</lastBuildDate>
     <item>
       <title>【注意喚起】多くの格安中華タブレットでマルウェアが確認されている件について【Keenadu】</title>
       <link>https://yasugad.hatenablog.com/entry/2026/03/02/190000</link>
@@ -606,6 +601,11 @@
       <title>Amazon ブラックフライデー セール開催中 おすすめ商品をピックアップします！</title>
       <link>https://yasugad.hatenablog.com/entry/2026/11/30/190000</link>
       <guid isPermaLink="false">https://yasugad.hatenablog.com/entry/2026/11/30/190000</guid>
+    </item>
+    <item>
+      <title>遊戯王 マスターデュエル 2026年11月の評価</title>
+      <link>https://yasugad.hatenablog.com/entry/2026/12/02/190000</link>
+      <guid isPermaLink="false">https://yasugad.hatenablog.com/entry/2026/12/02/190000</guid>
     </item>
   </channel>
 </rss>

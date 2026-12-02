@@ -6,37 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 01 Dec 2026 07:28:39 +0000</lastBuildDate>
-    <item>
-      <title>「XBOX史上最小」の超小型ワイヤレスコントローラー「XBOX Nano コントローラー」を使ってみた、手のひらサイズでゲームは快適に遊べるのか？</title>
-      <link>https://gigazine.net/news/20261110-microsoft-xbox-nano-controller/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261110-microsoft-xbox-nano-controller/</guid>
-    </item>
-    <item>
-      <title>無料のプロジェクト管理ツール「Leantime」、カンバン・一覧表・ガントビュー・iCal・タイムブロッキング・ホワイトボード・タイムシートを組み合わせて認知負荷を軽減することでADHD・失読症・自閉症を念頭に置いて設計</title>
-      <link>https://gigazine.net/news/20261110-leantime/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261110-leantime/</guid>
-    </item>
-    <item>
-      <title>GIGAZINE読者は記事広告で何をレビューしてほしいのか？</title>
-      <link>https://gigazine.net/news/20261111-gigazine-review-survey/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261111-gigazine-review-survey/</guid>
-    </item>
-    <item>
-      <title>限定300台アルミ削り出しボディが光る33万円のキーボード「HHKB Professional Elite」開封の儀＆外観こんな感じレビュー</title>
-      <link>https://gigazine.net/news/20261111-hhkb-professional-elite-appearance/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261111-hhkb-professional-elite-appearance/</guid>
-    </item>
-    <item>
-      <title>Microsoft幹部が開発したGPU用タスクマネージャー「gputaskman」、Windows・macOS・Linux対応で各タスクのGPU使用率やVRAM使用量をhtopっぽく監視できる</title>
-      <link>https://gigazine.net/news/20261111-gputaskman/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261111-gputaskman/</guid>
-    </item>
-    <item>
-      <title>「Happy Hacking Keyboard(HHKB)」シリーズ30周年記念の60％キーボード「HHKB Professional Elite」はどんな打ち心地なのか？実際にタイピングしてみた</title>
-      <link>https://gigazine.net/news/20261111-hhkb-professional-elite-usage/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261111-hhkb-professional-elite-usage/</guid>
-    </item>
+    <lastBuildDate>Wed, 02 Dec 2026 14:16:49 +0000</lastBuildDate>
     <item>
       <title>無料でWebサイト・DNS・AWS認証情報・クレカ・機密文書などにおとりを設置して不審な操作を検知できる「Canarytokens」、インストール不要でセルフホストにも対応</title>
       <link>https://gigazine.net/news/20261111-canarytokens/</link>
@@ -206,6 +176,36 @@
       <title>無料でデジタル文書の電子署名ができる「DocuSeal」、最大100MBのPDF・DOCX・XLSX・画像形式に対応して署名ワークフローを自動化しセルフホスト可能</title>
       <link>https://gigazine.net/news/20261130-docuseal/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261130-docuseal/</guid>
+    </item>
+    <item>
+      <title>ブラウザ内で3つのLinux VMがWebAssemblyで動いて表示されそれぞれ異なるブラウザFirefox・Chromium・Epiphanyが動作する「Side by Side」</title>
+      <link>https://gigazine.net/news/20261201-side-by-side/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261201-side-by-side/</guid>
+    </item>
+    <item>
+      <title>PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる</title>
+      <link>https://gigazine.net/news/20261201-meltype/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261201-meltype/</guid>
+    </item>
+    <item>
+      <title>アカウント登録不要＆無料で使える二要素認証アプリ「Ente Auth」iOS版を使ってみた、Face IDによるロックや自動暗号化バックアップにも対応</title>
+      <link>https://gigazine.net/news/20261202-ente-auth-ios/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261202-ente-auth-ios/</guid>
+    </item>
+    <item>
+      <title>高性能GPUを搭載したPC1台で複数人がローカルAIを使えるように「Open WebUI」を設定してみた</title>
+      <link>https://gigazine.net/news/20261202-open-webui-multi-user/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261202-open-webui-multi-user/</guid>
+    </item>
+    <item>
+      <title>いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー</title>
+      <link>https://gigazine.net/news/20261202-switchbot-hub4/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261202-switchbot-hub4/</guid>
+    </item>
+    <item>
+      <title>X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載</title>
+      <link>https://gigazine.net/news/20261202-openpost/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261202-openpost/</guid>
     </item>
   </channel>
 </rss>
