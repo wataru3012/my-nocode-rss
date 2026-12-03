@@ -6,37 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 02 Dec 2026 14:16:49 +0000</lastBuildDate>
-    <item>
-      <title>無料でWebサイト・DNS・AWS認証情報・クレカ・機密文書などにおとりを設置して不審な操作を検知できる「Canarytokens」、インストール不要でセルフホストにも対応</title>
-      <link>https://gigazine.net/news/20261111-canarytokens/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261111-canarytokens/</guid>
-    </item>
-    <item>
-      <title>「Qwen4-Max-Preview」が無料で使用可能になったのでゲームを作ってみた</title>
-      <link>https://gigazine.net/news/20261112-qwen4-preview/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261112-qwen4-preview/</guid>
-    </item>
-    <item>
-      <title>『ストリートファイター6』のリュウと春麗がPC画面上に登場して必殺技でウィンドウを吹っ飛ばす「Desktop Mate」のDLCを使ってみた</title>
-      <link>https://gigazine.net/news/20261112-desktop-mate-ryu-chunli-dlc/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261112-desktop-mate-ryu-chunli-dlc/</guid>
-    </item>
-    <item>
-      <title>無料・インストール不要で日本語を含む13言語のリアルタイム文字起こしがブラウザからできる「Voxtral Mini 4B Realtime WebGPU」、WebGPUを駆使して完全ローカル動作可能</title>
-      <link>https://gigazine.net/news/20261113-voxtral-mini-4b-realtime-webgpu/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261113-voxtral-mini-4b-realtime-webgpu/</guid>
-    </item>
-    <item>
-      <title>無料で時間管理用のカレンダーとタスク管理用のToDoアプリの両方を1つのタイムラインにまとめる「Mitra」、CalDAV・Googleカレンダー・Appleカレンダー・Notion・Todoist・Tempoと双方向同期可能</title>
-      <link>https://gigazine.net/news/20261114-mitra/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261114-mitra/</guid>
-    </item>
-    <item>
-      <title>ソニーの65万円超する金メッキ無酸素銅シャーシ採用のゴールデンなプレミアムウォークマン「NW-WM1ZM3」フォトレビュー</title>
-      <link>https://gigazine.net/news/20261115-sony-nw-wm1zm3-wm1am3-zx900/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261115-sony-nw-wm1zm3-wm1am3-zx900/</guid>
-    </item>
+    <lastBuildDate>Thu, 03 Dec 2026 18:35:40 +0000</lastBuildDate>
     <item>
       <title>AIノイズキャンセリング＆32bit float録音対応でE-Inkディスプレイ搭載のワイヤレスマイク「Insta360 Mic Pro」はどれほど高性能なのか実際に使ってみたよレビュー</title>
       <link>https://gigazine.net/news/20261115-insta360-mic-pro-usage/</link>
@@ -188,6 +158,11 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261201-meltype/</guid>
     </item>
     <item>
+      <title>いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー</title>
+      <link>https://gigazine.net/news/20261202-switchbot-hub4/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261202-switchbot-hub4/</guid>
+    </item>
+    <item>
       <title>アカウント登録不要＆無料で使える二要素認証アプリ「Ente Auth」iOS版を使ってみた、Face IDによるロックや自動暗号化バックアップにも対応</title>
       <link>https://gigazine.net/news/20261202-ente-auth-ios/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261202-ente-auth-ios/</guid>
@@ -198,14 +173,39 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261202-open-webui-multi-user/</guid>
     </item>
     <item>
-      <title>いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー</title>
-      <link>https://gigazine.net/news/20261202-switchbot-hub4/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261202-switchbot-hub4/</guid>
-    </item>
-    <item>
       <title>X・YouTube・Instagram・TikTok・Bluesky・Discordなどへの予約投稿・自動再投稿・コメントとDMの集中管理ができる「OpenPost」、GitHubのリリースやRSSから自動投稿するワークフロー機能や画像・動画エディターも搭載</title>
       <link>https://gigazine.net/news/20261202-openpost/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261202-openpost/</guid>
+    </item>
+    <item>
+      <title>ファイルを圧縮すると逆にサイズが大きくなる逆圧縮ツール「Evihcra」</title>
+      <link>https://gigazine.net/news/20261203-evihcra/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261203-evihcra/</guid>
+    </item>
+    <item>
+      <title>Sakana AIがスマホアプリ「Sakana AIアプリ」をリリースしたので使ってみた</title>
+      <link>https://gigazine.net/news/20261203-sakana-ai-app/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261203-sakana-ai-app/</guid>
+    </item>
+    <item>
+      <title>ザンギエフのダブルラリアットやジュリの天穿輪をPCウィンドウにお見舞いできる「Desktop Mate」のスト6コラボDLC第2弾を使ってみたレビュー</title>
+      <link>https://gigazine.net/news/20261203-desktop-mate-zangief-juri-dlc/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261203-desktop-mate-zangief-juri-dlc/</guid>
+    </item>
+    <item>
+      <title>ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル</title>
+      <link>https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/</guid>
+    </item>
+    <item>
+      <title>無料の二要素認証アプリ「Ente Auth」でSteamの認証コードを生成したり認証コードを一時的に共有したりしてみた</title>
+      <link>https://gigazine.net/news/20261203-ente-auth-ios-steam/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261203-ente-auth-ios-steam/</guid>
+    </item>
+    <item>
+      <title>【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー</title>
+      <link>https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/</guid>
     </item>
   </channel>
 </rss>
