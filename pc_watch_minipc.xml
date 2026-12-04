@@ -6,32 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 03 Dec 2026 18:34:30 +0000</lastBuildDate>
-    <item>
-      <title>Android 16搭載のスマホ型電子ペーパー「BOOX Palma 3」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2156781.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2156781.html</guid>
-    </item>
-    <item>
-      <title>落下・水濡れも無償修理。大学4年間を任せられる「VAIO F14」を親目線で試す</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2156881.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2156881.html</guid>
-    </item>
-    <item>
-      <title>SX14-R愛用者の本音。「VAIO S13」でうらやましかったのは手厚い新保証だった</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2156884.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2156884.html</guid>
-    </item>
-    <item>
-      <title>VAIO S13が約976gへ軽量化。しかもユーザー過失の物損故障が無償修理に</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2156889.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2156889.html</guid>
-    </item>
-    <item>
-      <title>21万円台からのVAIO F14/F16、USB4対応に加え落下や水濡れも無償修理に</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2156893.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2156893.html</guid>
-    </item>
+    <lastBuildDate>Fri, 04 Dec 2026 23:37:25 +0000</lastBuildDate>
     <item>
       <title>落下も水濡れも「自己責任」にしないVAIOの新メーカー保証、回数制限すらなし</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2156898.html</link>
@@ -126,6 +101,11 @@
       <title>完全ローカルで動くレッツノート向け議事録AI、パナソニックが無償提供</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2158799.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2158799.html</guid>
+    </item>
+    <item>
+      <title>36万円でも後悔なし！AirからiPhone Duoへ、ただし左利きには試練</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</guid>
     </item>
     <item>
       <title>これくらいがちょうどいい、ほぼ無音のRyzen AI 7 450ミニPC</title>
@@ -243,39 +223,9 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161277.html</guid>
     </item>
     <item>
-      <title>【コラム】36万円でも後悔なし！AirからiPhone Duoへ、ただし左利きには試練</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</guid>
-    </item>
-    <item>
-      <title>【コラム】Blender初心者がAIエージェントとダンス動画を3D化、回り込みで撮り直してみた</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2158334.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/nishikawa/2158334.html</guid>
-    </item>
-    <item>
-      <title>【コラム】プロセッサが完成しないまま逝ったTachyumと、静かに幕を引いたTransferJet</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/tidbit/2158648.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/tidbit/2158648.html</guid>
-    </item>
-    <item>
-      <title>【特集】メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html</guid>
-    </item>
-    <item>
-      <title>【コラム】分割キーボード沼に1年、頭のてっぺんまで沈んだ話</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2160455.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2160455.html</guid>
-    </item>
-    <item>
       <title>ほぼすべてのDAIVが集結。マウスが建設DX展で、ローカルAIミニPCなど展示</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2161377.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161377.html</guid>
-    </item>
-    <item>
-      <title>VRAM 16GBのRadeon RX 9060 XTビデオカードが約4万7千円引き</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2161430.html</guid>
     </item>
     <item>
       <title>Air派も本気で乗り換え検討か!? 300g超軽い“触れる”16型MacBook Pro</title>
@@ -283,64 +233,29 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2161222.html</guid>
     </item>
     <item>
-      <title>ChatGPT Plusでも常時稼働AIエージェント「dots」が利用可能に</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2161505.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161505.html</guid>
+      <title>メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html</guid>
     </item>
     <item>
-      <title>強誘電体で軽量/低電力な次世代HDD実現へ。WDと東京科学大学が研究拠点設立</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2161540.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161540.html</guid>
+      <title>プレミアムノートDell“XPS”が16万円台から！アルミ削り出し、約1kg、2.5K/120Hzの完成度＜XPS 13実機動画解説＞</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/special/2161736.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2161736.html</guid>
     </item>
     <item>
-      <title>カセットが「かわいい平成レトロ」に、「ちゃお」付録は声を吹き込む録音機</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/yajiuma/2161601.html</guid>
+      <title>ミニPCに画面もバッテリも！天空「TENKU PICO 5」登場。2in1も同時発売</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2162038.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162038.html</guid>
     </item>
     <item>
-      <title>ASUS、4枚刺し対応のArc Pro B70搭載AIアクセラレータ。ECCメモリ採用</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2161595.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161595.html</guid>
+      <title>8型の「GPD WIN Mini Ultra」、日本では来年2月発売</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2162061.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162061.html</guid>
     </item>
     <item>
-      <title>音声版Jev型“判断だけAI”「Qwen-Audio-Jev」、オープンウェイト公開</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2161627.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161627.html</guid>
-    </item>
-    <item>
-      <title>バッファロー、全ポートUSB 3.2 Gen 2 Type-Cのバスパワーハブ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2161718.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161718.html</guid>
-    </item>
-    <item>
-      <title>JAPANNEXT、ホワイトでWQHD/200Hzの27型ゲーミングモニターなど4製品</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2161747.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2161747.html</guid>
-    </item>
-    <item>
-      <title>M.2スロットを3基のRyzenミニPCが約1万4千円オフ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2161437.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2161437.html</guid>
-    </item>
-    <item>
-      <title>約8万5千円オフ！RTX 5060搭載ノートがブラックフライデーで大幅値引き</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2161452.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2161452.html</guid>
-    </item>
-    <item>
-      <title>G TUNEのRTX 5060搭載ゲーミングPCが約4万4千円オフに</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2161469.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2161469.html</guid>
-    </item>
-    <item>
-      <title>SamsungのNVMe SSD 2TBが1万5千円引き。キオクシア製もセール中！</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2161497.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2161497.html</guid>
-    </item>
-    <item>
-      <title>Ryzen搭載のミニPCが3万円引き！Amazonブラックフライデープライムセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2161680.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2161680.html</guid>
+      <title>NVIDIA RTX Spark搭載のミニPCがMSIから登場</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2162041.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162041.html</guid>
     </item>
   </channel>
 </rss>
