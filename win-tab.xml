@@ -6,17 +6,7 @@
     <description>Wintab</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 23:37:45 +0000</lastBuildDate>
-    <item>
-      <title>dynabook C8・C9・CZ/HA － Core Ultra シリーズ3搭載の16インチスタンダードノート、筐体も一新！</title>
-      <link>https://win-tab.net/dynabook/c9-c8-cz-ha-2611191/</link>
-      <guid isPermaLink="false">https://win-tab.net/dynabook/c9-c8-cz-ha-2611191/</guid>
-    </item>
-    <item>
-      <title>ALLDOCUBEの楽天ブラックフライデー － 人気の「iPlay 80 miniシリーズ」がセール価格に。11インチの「iPlay 80E」には特別クーポンも！</title>
-      <link>https://win-tab.net/sale/alldocube-rakuten-sale-2611192/</link>
-      <guid isPermaLink="false">https://win-tab.net/sale/alldocube-rakuten-sale-2611192/</guid>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 22:54:40 +0000</lastBuildDate>
     <item>
       <title>ORICO 3-in-1 ノートPCスタンド PN1 レビュー － ノートPC・タブレット・スマホに対応、コンパクトに折りたためるアルミ合金製スタンド</title>
       <link>https://win-tab.net/acc/orico-pn1-review-2611201/</link>
@@ -206,6 +196,16 @@
       <title>Lenovo セール情報 － 今週は安い！軽量で上位スペックのモバイルノートが15万円台から！ポイント10倍モデルも多数！</title>
       <link>https://win-tab.net/sale/lenovo-sale-2612043/</link>
       <guid isPermaLink="false">https://win-tab.net/sale/lenovo-sale-2612043/</guid>
+    </item>
+    <item>
+      <title>TENKU PICO 5 － 5.5インチディスプレイ搭載の超小型Windows PC、豊富なポートも備える「ミニPC兼タブレット」</title>
+      <link>https://win-tab.net/others/tenku-pico-5-2612051/</link>
+      <guid isPermaLink="false">https://win-tab.net/others/tenku-pico-5-2612051/</guid>
+    </item>
+    <item>
+      <title>NiPoGi P1 (Ryzen 3 5425U) レビュー － 5万円前後でRAM16GB/SSD512GB、事務作業や普段使いをサクサクこなすミニPC</title>
+      <link>https://win-tab.net/imported/nipogi-p1-ryzen-3-5425u-review-2612052/</link>
+      <guid isPermaLink="false">https://win-tab.net/imported/nipogi-p1-ryzen-3-5425u-review-2612052/</guid>
     </item>
   </channel>
 </rss>

@@ -6,17 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 04 Dec 2026 23:38:37 +0000</lastBuildDate>
-    <item>
-      <title>無料で高校1年生(数学IA履修程度)を対象に大規模言語モデル(LLM)・GPTの仕組みを数学とプログラミングの初歩から順番に作って学ぶ教材「microgpt-lesson」、Google Colabで動作</title>
-      <link>https://gigazine.net/news/20261116-microgpt-lesson/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261116-microgpt-lesson/</guid>
-    </item>
-    <item>
-      <title>ブラウザ上でWindows 98向けソフトのオリジナル実行ファイルが動作するエミュレーター「Wine-Assembly」</title>
-      <link>https://gigazine.net/news/20261117-wine-assembly/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261117-wine-assembly/</guid>
-    </item>
+    <lastBuildDate>Sat, 05 Dec 2026 22:55:30 +0000</lastBuildDate>
     <item>
       <title>メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「Cloudflare Tunnel＋Access」を設定してみた</title>
       <link>https://gigazine.net/news/20261119-cloudflare-tunnel-local-ai/</link>
@@ -198,14 +188,24 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261203-ente-auth-ios-steam/</guid>
     </item>
     <item>
+      <title>自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK</title>
+      <link>https://gigazine.net/news/20261204-switchbot-s30/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261204-switchbot-s30/</guid>
+    </item>
+    <item>
       <title>複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた</title>
       <link>https://gigazine.net/news/20261204-open-webui-security-authentication/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261204-open-webui-security-authentication/</guid>
     </item>
     <item>
-      <title>自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK</title>
-      <link>https://gigazine.net/news/20261204-switchbot-s30/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261204-switchbot-s30/</guid>
+      <title>「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた</title>
+      <link>https://gigazine.net/news/20261205-desktop-mate-one/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261205-desktop-mate-one/</guid>
+    </item>
+    <item>
+      <title>RGBで表現できる全1677万7216色を1つの立方体に詰め込んで自由に探索できる「RGB Cube」</title>
+      <link>https://gigazine.net/news/20261205-rgb-cube/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261205-rgb-cube/</guid>
     </item>
   </channel>
 </rss>
