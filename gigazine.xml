@@ -6,17 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 05 Dec 2026 22:55:30 +0000</lastBuildDate>
-    <item>
-      <title>メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「Cloudflare Tunnel＋Access」を設定してみた</title>
-      <link>https://gigazine.net/news/20261119-cloudflare-tunnel-local-ai/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261119-cloudflare-tunnel-local-ai/</guid>
-    </item>
-    <item>
-      <title>Qi2対応・最大25Wの急速充電＆最高峰の冷却性能でスピーディーかつ熱くならずに充電できるAnkerのモバイルバッテリー「MagGo Power Bank 2 Pro」を使ってみた</title>
-      <link>https://gigazine.net/news/20261119-anker-maggo-power-bank-2-pro/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261119-anker-maggo-power-bank-2-pro/</guid>
-    </item>
+    <lastBuildDate>Sun, 06 Dec 2026 23:02:44 +0000</lastBuildDate>
     <item>
       <title>録音の文字起こし・リアルタイム文字起こし・テキストの音声読み上げができる「speech.cpp」はGPU不要でCPUだけで動作可能</title>
       <link>https://gigazine.net/news/20261119-speech-cpp/</link>
@@ -206,6 +196,16 @@
       <title>RGBで表現できる全1677万7216色を1つの立方体に詰め込んで自由に探索できる「RGB Cube」</title>
       <link>https://gigazine.net/news/20261205-rgb-cube/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261205-rgb-cube/</guid>
+    </item>
+    <item>
+      <title>YouTubeの煽りすぎのタイトルとサムネイル画像を自動的に置き換えるブラウザ拡張機能「DeArrow」</title>
+      <link>https://gigazine.net/news/20261206-dearrow/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261206-dearrow/</guid>
+    </item>
+    <item>
+      <title>無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録</title>
+      <link>https://gigazine.net/news/20261206-anything-frontend-art-direction/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261206-anything-frontend-art-direction/</guid>
     </item>
   </channel>
 </rss>
