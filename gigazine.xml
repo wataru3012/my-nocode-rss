@@ -6,32 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 23:02:44 +0000</lastBuildDate>
-    <item>
-      <title>録音の文字起こし・リアルタイム文字起こし・テキストの音声読み上げができる「speech.cpp」はGPU不要でCPUだけで動作可能</title>
-      <link>https://gigazine.net/news/20261119-speech-cpp/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261119-speech-cpp/</guid>
-    </item>
-    <item>
-      <title>VPN通信に使うWireGuardやOpenVPNをターミナルUIの1画面で管理できる「Vortix」、マルチトンネル制御・リアルタイムテレメトリ・リークガード機能を搭載</title>
-      <link>https://gigazine.net/news/20261120-vortix/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261120-vortix/</guid>
-    </item>
-    <item>
-      <title>無料でセルフホストできWindows・macOS・LinuxアプリもあるRSSリーダー「WyrmRSS」、YouTube動画の再生やDiscord・Slackへの新着通知も可能</title>
-      <link>https://gigazine.net/news/20261121-wyrmrss/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261121-wyrmrss/</guid>
-    </item>
-    <item>
-      <title>無料でSSOだけに特化してユーザーとグループを作成・管理できる「Pocket ID」、パスキーのみをベースに構築されいくつでも追加できてセルフホストも可能</title>
-      <link>https://gigazine.net/news/20261122-pocket-id/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261122-pocket-id/</guid>
-    </item>
-    <item>
-      <title>「PCの父」のオススメ本・史上最高の小説100選・ソニー「WF-1000XM5」レビューなどAmazonで売上トップ10のGIGAZINE記事ランキング2026年10月版はコレ！</title>
-      <link>https://gigazine.net/news/20261123-gigazine-kindle-ranking-2026-10/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261123-gigazine-kindle-ranking-2026-10/</guid>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 05:31:40 +0000</lastBuildDate>
     <item>
       <title>ケガの応急処置や飲料水の入手方法など膨大なサバイバル情報をPCに保存してオフラインで閲覧可能にする「Lastbook」</title>
       <link>https://gigazine.net/news/20261123-lastbook-offline-knowledge/</link>
@@ -206,6 +181,31 @@
       <title>無料でAIコーディングエージェント向けに配色・書体・余白・構図を題材から決める日本語のフロントエンドデザインスキル「Anything Frontend Art Direction」、247作品の調査データと単体HTMLの映画祭作例を収録</title>
       <link>https://gigazine.net/news/20261206-anything-frontend-art-direction/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261206-anything-frontend-art-direction/</guid>
+    </item>
+    <item>
+      <title>日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場</title>
+      <link>https://gigazine.net/news/20261207-micromorts/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261207-micromorts/</guid>
+    </item>
+    <item>
+      <title>Google検索で自分のYouTube・X・TikTokなどをアピールできる「検索プロフィール」が日本で利用可能に</title>
+      <link>https://gigazine.net/news/20261207-google-search-profile-japan/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261207-google-search-profile-japan/</guid>
+    </item>
+    <item>
+      <title>普段使っているAIエージェントにブラウザ操作を丸投げできる無料＆オープンソースの「BrowserOS neo」を使ってみた</title>
+      <link>https://gigazine.net/news/20261207-browseros-neo/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261207-browseros-neo/</guid>
+    </item>
+    <item>
+      <title>デスクトップにニコニコ動画のマスコットを召喚できる「Desktop Mate」のDLC「ニコニコテレビちゃん」レビュー、ニコニコおなじみの弾幕や時報が楽しめる</title>
+      <link>https://gigazine.net/news/20261208-desktop-mate-niconico-tv-chan/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261208-desktop-mate-niconico-tv-chan/</guid>
+    </item>
+    <item>
+      <title>広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能</title>
+      <link>https://gigazine.net/news/20261207-adguard-vpn/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261207-adguard-vpn/</guid>
     </item>
   </channel>
 </rss>

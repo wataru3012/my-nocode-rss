@@ -6,12 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 23:01:44 +0000</lastBuildDate>
-    <item>
-      <title>Nobara Linux とは？Fedora をゲーム向けに整えた、実用派 Linux のクセと注意点</title>
-      <link>https://pc-freedom.net/basic/what-is-nobara-linux/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/basic/what-is-nobara-linux/</guid>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 05:30:36 +0000</lastBuildDate>
     <item>
       <title>CachyOS とは？Arch 系 Linux の速さと KDE の快適さを実機で試す</title>
       <link>https://pc-freedom.net/basic/what-is-cachyos/</link>
@@ -186,6 +181,11 @@
       <title>Athena OS とは？「必要なツールだけ入れる」Arch／Nix 系セキュリティ Linux を試してみた</title>
       <link>https://pc-freedom.net/linux/what-is-athena-os/</link>
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-athena-os/</guid>
+    </item>
+    <item>
+      <title>GuideOS とは？ドイツ語しか話さない、コミュニティ発の Debian 系 Linux</title>
+      <link>https://pc-freedom.net/linux/what-is-guideos/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-guideos/</guid>
     </item>
   </channel>
 </rss>

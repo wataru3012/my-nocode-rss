@@ -6,22 +6,7 @@
     <description>Wintab</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 06 Dec 2026 23:01:53 +0000</lastBuildDate>
-    <item>
-      <title>Lenovo ThinkBook 14 Gen 9 (14型 Snapdragon) － Intel/AMD版に続きSnapdragon版が登場！NPUが高性能なビジネス向け14インチノート</title>
-      <link>https://win-tab.net/lenovo/thinkbook-14-gen-9-snapdragon-2611211/</link>
-      <guid isPermaLink="false">https://win-tab.net/lenovo/thinkbook-14-gen-9-snapdragon-2611211/</guid>
-    </item>
-    <item>
-      <title>INNOCN CB27Q1 レビュー － スタイリッシュなホワイトボディが素晴らしい！2.5K解像度で仕事やゲームに「ちょうどいい」27インチモニター</title>
-      <link>https://win-tab.net/acc/innocn-cb27q1-review-2611212/</link>
-      <guid isPermaLink="false">https://win-tab.net/acc/innocn-cb27q1-review-2611212/</guid>
-    </item>
-    <item>
-      <title>Android 17搭載のタブレット、TECLAST M60がAmazonでセール中、読者クーポンでさらにお買い得に！</title>
-      <link>https://win-tab.net/sale/teclast-m60-amazon-sale-2611221/</link>
-      <guid isPermaLink="false">https://win-tab.net/sale/teclast-m60-amazon-sale-2611221/</guid>
-    </item>
+    <lastBuildDate>Tue, 08 Dec 2026 05:30:48 +0000</lastBuildDate>
     <item>
       <title>pCloudのブラックフライデーセールは11月28日まで！クラウドストレージ買い切りプランや3 in 1バンドルが60%以上の割引に！</title>
       <link>https://win-tab.net/sale/pcloud-black-friday-2611222/</link>
@@ -206,6 +191,21 @@
       <title>Amazonブラックフライデーはもうすぐ終了 － 液タブ、ハンコン、そして最後は「靴」！？おっさんが個人的に欲しいもの5選</title>
       <link>https://win-tab.net/sale/amazon-black-friday-final-2612062/</link>
       <guid isPermaLink="false">https://win-tab.net/sale/amazon-black-friday-final-2612062/</guid>
+    </item>
+    <item>
+      <title>GPD WIN Mini Ultra － Intel Arc G3 Extreme搭載、8インチに大型化した物理キーボード付きポータブルゲーミングPC</title>
+      <link>https://win-tab.net/imported/gpd-win-mini-ultra-2612071/</link>
+      <guid isPermaLink="false">https://win-tab.net/imported/gpd-win-mini-ultra-2612071/</guid>
+    </item>
+    <item>
+      <title>ORICO GB02 レビュー － 変換アダプタ不要のデュアル端子USBメモリ。Type-AとType-Cの同時接続も試してみた！</title>
+      <link>https://win-tab.net/acc/orico-gb02-review-2612072/</link>
+      <guid isPermaLink="false">https://win-tab.net/acc/orico-gb02-review-2612072/</guid>
+    </item>
+    <item>
+      <title>ALLDOCUBE iPlay 80H － 性能は控えめながらFHDディスプレイや4スピーカーなど「ツボ」はしっかり押さえた11インチタブレット</title>
+      <link>https://win-tab.net/android/alldocube-iplay-80h-2612081/</link>
+      <guid isPermaLink="false">https://win-tab.net/android/alldocube-iplay-80h-2612081/</guid>
     </item>
   </channel>
 </rss>
