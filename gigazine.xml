@@ -6,17 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 08 Dec 2026 05:31:40 +0000</lastBuildDate>
-    <item>
-      <title>ケガの応急処置や飲料水の入手方法など膨大なサバイバル情報をPCに保存してオフラインで閲覧可能にする「Lastbook」</title>
-      <link>https://gigazine.net/news/20261123-lastbook-offline-knowledge/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261123-lastbook-offline-knowledge/</guid>
-    </item>
-    <item>
-      <title>好みの柄の猫ちゃんを思う存分なでなでできる「猫撫でシミュレーター」が登場、デブ猫やちび猫やゴロゴロ音まで完全再現</title>
-      <link>https://gigazine.net/news/20261124-cat-pet-simulator/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261124-cat-pet-simulator/</guid>
-    </item>
+    <lastBuildDate>Wed, 09 Dec 2026 02:15:44 +0000</lastBuildDate>
     <item>
       <title>無料のCloudflareアカウントを使って動かすパーソナルAIエージェント「Talorys」</title>
       <link>https://gigazine.net/news/20261125-talorys/</link>
@@ -201,6 +191,16 @@
       <title>デスクトップにニコニコ動画のマスコットを召喚できる「Desktop Mate」のDLC「ニコニコテレビちゃん」レビュー、ニコニコおなじみの弾幕や時報が楽しめる</title>
       <link>https://gigazine.net/news/20261208-desktop-mate-niconico-tv-chan/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261208-desktop-mate-niconico-tv-chan/</guid>
+    </item>
+    <item>
+      <title>Android 18(Daifuku)のベータ版をPixelにインストールする手順まとめ</title>
+      <link>https://gigazine.net/news/20261209-android-18-beta-pixel/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261209-android-18-beta-pixel/</guid>
+    </item>
+    <item>
+      <title>小説家が本当に必要とする機能満載の無料アプリ「NEO」、『サイロ』作者が小説家志望向けに自作</title>
+      <link>https://gigazine.net/news/20261209-neo-author/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261209-neo-author/</guid>
     </item>
     <item>
       <title>広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能</title>
