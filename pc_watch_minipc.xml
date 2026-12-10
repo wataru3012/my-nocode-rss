@@ -6,27 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 02:14:32 +0000</lastBuildDate>
-    <item>
-      <title>ミニマルデザイン採用の14型モバイル「dynabook M6」。16型ノートも</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2157285.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2157285.html</guid>
-    </item>
-    <item>
-      <title>クラムシェルの夢は滅びぬ。Arc G3 Extreme搭載の8型「GPD WIN Mini Ultra」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2157343.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2157343.html</guid>
-    </item>
-    <item>
-      <title>WebやSNSを省いた携帯「INFOBAR ZERO」発表。通話とSMSに特化</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2157488.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2157488.html</guid>
-    </item>
-    <item>
-      <title>変形する13.3型「VAIO T work」が販路拡大。カスタマイズも拡充</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2157584.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2157584.html</guid>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 06:30:16 +0000</lastBuildDate>
     <item>
       <title>デスクトップ版RTX Sparkはどこまで速い？128GB搭載のノートPC版と比較</title>
       <link>https://pc.watch.impress.co.jp/docs/column/hothot/2157471.html</link>
@@ -81,6 +61,11 @@
       <title>完全ローカルで動くレッツノート向け議事録AI、パナソニックが無償提供</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2158799.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2158799.html</guid>
+    </item>
+    <item>
+      <title>36万円でも後悔なし！AirからiPhone Duoへ、ただし左利きには試練</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</guid>
     </item>
     <item>
       <title>これくらいがちょうどいい、ほぼ無音のRyzen AI 7 450ミニPC</title>
@@ -168,11 +153,6 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2159508.html</guid>
     </item>
     <item>
-      <title>新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid>
-    </item>
-    <item>
       <title>ユニットコム、GeForce RTXシリーズ2基搭載のワークステーション</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2160867.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2160867.html</guid>
@@ -233,104 +213,9 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162041.html</guid>
     </item>
     <item>
-      <title>約217万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</guid>
-    </item>
-    <item>
-      <title>M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も……</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</guid>
-    </item>
-    <item>
       <title>社外秘のデータをローカルAIで活用してみたら、想像以上に実用的だった</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/special/2159543.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2159543.html</guid>
-    </item>
-    <item>
-      <title>【コラム】36万円でも後悔なし！AirからiPhone Duoへ、ただし左利きには試練</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</guid>
-    </item>
-    <item>
-      <title>【コラム】Blender初心者がAIエージェントとダンス動画を3D化、回り込みで撮り直してみた</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2158334.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/nishikawa/2158334.html</guid>
-    </item>
-    <item>
-      <title>【コラム】プロセッサが完成しないまま逝ったTachyumと、静かに幕を引いたTransferJet</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/tidbit/2158648.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/tidbit/2158648.html</guid>
-    </item>
-    <item>
-      <title>【特集】メモリ8GBでもWindows 11は快適に？26H2の最適化を実測してみた</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2160257.html</guid>
-    </item>
-    <item>
-      <title>【コラム】分割キーボード沼に1年、頭のてっぺんまで沈んだ話</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2160455.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2160455.html</guid>
-    </item>
-    <item>
-      <title>全評価項目が最悪のTeamViewer脆弱性、今すぐ更新を</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162740.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162740.html</guid>
-    </item>
-    <item>
-      <title>AIを乗り換えても指示やスキルはそのまま、OpenAIら4社が新構想</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162716.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162716.html</guid>
-    </item>
-    <item>
-      <title>ガチくんに! 第443回切り抜き「どぐら、こばやん化が進む/エドの水着コス追加ほか」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162763.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162763.html</guid>
-    </item>
-    <item>
-      <title>2.74Tの「MiniMax M4」登場。限られたHBM容量でも高効率動作</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162765.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162765.html</guid>
-    </item>
-    <item>
-      <title>消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162789.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162789.html</guid>
-    </item>
-    <item>
-      <title>第12～14世代Intel Coreのハイパースレッディングに不具合、修正予定なし</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162908.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162908.html</guid>
-    </item>
-    <item>
-      <title>Cohere、日本語対応の音声認識「Transcribe 2」公開。軽量版Nanoも</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162911.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162911.html</guid>
-    </item>
-    <item>
-      <title>OpenAI、自然言語でデモ動画を作成できるCodexプラグイン「Capture」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162924.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162924.html</guid>
-    </item>
-    <item>
-      <title>OBS Studio最新ベータ版、VST3フィルタとASIOに対応</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162963.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162963.html</guid>
-    </item>
-    <item>
-      <title>330円のダイソー「ロール式ガジェットケース」。アリと思ったが意外とクセが……</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163021.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163021.html</guid>
-    </item>
-    <item>
-      <title>HDDの記録方式は買ったあとで決めればいい、WDが「TrackFlex」発表</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162999.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162999.html</guid>
-    </item>
-    <item>
-      <title>1枚で100億画素超！ローマン宇宙望遠鏡の初画像をNASAが公開</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163055.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163055.html</guid>
     </item>
     <item>
       <title>エプダイ、ファンレスも選べる体積約0.74LのIntel N150搭載ミニPC</title>
@@ -338,34 +223,114 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163059.html</guid>
     </item>
     <item>
-      <title>サンワサプライ、吸引力21,000PaのUSB Type-C充電式ハンディクリーナー</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163086.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163086.html</guid>
+      <title>HP、次世代Intel CPU搭載の軽量モバイルノート</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163402.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163402.html</guid>
     </item>
     <item>
-      <title>Ryzen 7搭載ミニPCが約1万6千円引き！Amazonタイムセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2162689.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2162689.html</guid>
+      <title>荒木美鈴さんも驚く小ささ！卓上GALLERIAはRTX 5070 Ti搭載でゲームも配信も快適</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/special/2158634.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2158634.html</guid>
     </item>
     <item>
-      <title>天空の10.5型UMPCがAmazonクーポンで約2万7千円引き！</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2162707.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2162707.html</guid>
+      <title>【レビュー】新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid>
     </item>
     <item>
-      <title>約2万2千円引き！iFLYTEKのE-InkタブレットがAmazonクーポンでオトク</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2162721.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2162721.html</guid>
+      <title>【特集】壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html</guid>
     </item>
     <item>
-      <title>1万円引き！MSIの27型ゲーミングモニターがAmazonでセール中</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2162729.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2162729.html</guid>
+      <title>【レビュー】約217万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</guid>
     </item>
     <item>
-      <title>1,061円引きクーポンでほぼ半額！ウィルキンソン タンサンがAmazonでオトク</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2162747.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2162747.html</guid>
+      <title>消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2162789.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162789.html</guid>
+    </item>
+    <item>
+      <title>【レビュー】M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も……</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</guid>
+    </item>
+    <item>
+      <title>PerplexityでAutodesk Fusionを自動操作。HPが独占利用</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163406.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163406.html</guid>
+    </item>
+    <item>
+      <title>バッテリの処分、本当に楽になった？「PSP」で苦労した筆者の結論</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2163321.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2163321.html</guid>
+    </item>
+    <item>
+      <title>8インチ好きなら、iPad mini(A20 Pro)のOLEDと薄さに感動せざるを得ない</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2163232.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2163232.html</guid>
+    </item>
+    <item>
+      <title>自宅がハードオフのジャンクコーナーに!? あの青いコンテナのミニチュア版をゲットした</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163368.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2163368.html</guid>
+    </item>
+    <item>
+      <title>GMKtecのRyzen搭載ミニPCがセール。5万円台半ばで購入可能に！</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163432.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163432.html</guid>
+    </item>
+    <item>
+      <title>天板中央にロゴ、CM登場の「mouse X2」特別デザインモデル</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163448.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163448.html</guid>
+    </item>
+    <item>
+      <title>Windows 11の検索がまた新しくなった。ただし日本語環境は当面古いまま</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163471.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163471.html</guid>
+    </item>
+    <item>
+      <title>Google AI Ultra利用者は他社製エージェントでGemini 4を試験利用可能に</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163533.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163533.html</guid>
+    </item>
+    <item>
+      <title>繰り返し編集対応の画像生成AI「Ideogram 4.6」の重み公開。24GBのGPUで動作</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163564.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163564.html</guid>
+    </item>
+    <item>
+      <title>読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163601.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163601.html</guid>
+    </item>
+    <item>
+      <title>4G LTE対応のAndroidタブレットがAmazonで5千円オフ</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163444.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163444.html</guid>
+    </item>
+    <item>
+      <title>オーディオテクニカのモニターヘッドフォンが3,300円引き</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163450.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163450.html</guid>
+    </item>
+    <item>
+      <title>シャープのコードレス掃除機が1万2千円オフ。ダイソンは約2万9千円引き！</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163457.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163457.html</guid>
+    </item>
+    <item>
+      <title>XPPen、液晶タブレットが最大25%オフになるクリスマスセール</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163500.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163500.html</guid>
+    </item>
+    <item>
+      <title>ヒロアカコラボの日清どん兵衛と焼そばU.F.O.×10個セットが1,149円引き</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163492.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163492.html</guid>
     </item>
   </channel>
 </rss>

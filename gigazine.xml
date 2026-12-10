@@ -6,22 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 02:15:44 +0000</lastBuildDate>
-    <item>
-      <title>無料のCloudflareアカウントを使って動かすパーソナルAIエージェント「Talorys」</title>
-      <link>https://gigazine.net/news/20261125-talorys/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261125-talorys/</guid>
-    </item>
-    <item>
-      <title>「猫なで」に続き「馬なで」や「うさぎなで」ができるシミュレーターまで登場、いろんな動物をなで放題で癒され放題</title>
-      <link>https://gigazine.net/news/20261126-pet-horse-rabbit-simulator/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261126-pet-horse-rabbit-simulator/</guid>
-    </item>
-    <item>
-      <title>プロの録音したマルチサンプリング効果音が50種類以上使えて商用利用・改変も自由にOKな「Button Sounds」</title>
-      <link>https://gigazine.net/news/20261126-button-sounds/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261126-button-sounds/</guid>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 06:31:25 +0000</lastBuildDate>
     <item>
       <title>Windows・Mac・Linux・AndroidでファイルやテキストをLAN・インターネット経由で共有できる「flipflop」を使ってみた</title>
       <link>https://gigazine.net/news/20261126-flipflop/</link>
@@ -173,6 +158,11 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261206-anything-frontend-art-direction/</guid>
     </item>
     <item>
+      <title>広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能</title>
+      <link>https://gigazine.net/news/20261207-adguard-vpn/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261207-adguard-vpn/</guid>
+    </item>
+    <item>
       <title>日常生活のさまざまな行動で死亡するリスクを比較できるウェブサイトが登場</title>
       <link>https://gigazine.net/news/20261207-micromorts/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261207-micromorts/</guid>
@@ -203,9 +193,19 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261209-neo-author/</guid>
     </item>
     <item>
-      <title>広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能</title>
-      <link>https://gigazine.net/news/20261207-adguard-vpn/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261207-adguard-vpn/</guid>
+      <title>Googleの画像生成AI「Nano Banana 3」が登場したので使ってみた、編集機能が大幅強化され日本語も描画可能</title>
+      <link>https://gigazine.net/news/20261209-nano-banana-3/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261209-nano-banana-3/</guid>
+    </item>
+    <item>
+      <title>Apple初となる折りたたみスマホ「iPhone Duo」がついに届いたので外観やサイズ感・画面の折り目などをじっくりチェックしてみた</title>
+      <link>https://gigazine.net/news/20261209-apple-iphone-duo-appearance/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261209-apple-iphone-duo-appearance/</guid>
+    </item>
+    <item>
+      <title>Thunderbirdでメール作成や転送の前に差出人アドレスを必ず選ばせて誤送信を防ぐアドオン「Identity Chooser」</title>
+      <link>https://gigazine.net/news/20261209-identity-chooser/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261209-identity-chooser/</guid>
     </item>
   </channel>
 </rss>

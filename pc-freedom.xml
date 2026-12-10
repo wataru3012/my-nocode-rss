@@ -6,12 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 09 Dec 2026 02:14:42 +0000</lastBuildDate>
-    <item>
-      <title>CachyOS とは？Arch 系 Linux の速さと KDE の快適さを実機で試す</title>
-      <link>https://pc-freedom.net/basic/what-is-cachyos/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/basic/what-is-cachyos/</guid>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 06:30:25 +0000</lastBuildDate>
     <item>
       <title>Peppermint OS とは？ブラウザすら自分で選ぶ、軽量 Debian 系 Linux</title>
       <link>https://pc-freedom.net/basic/what-is-peppermint-os/</link>
@@ -186,6 +181,11 @@
       <title>GuideOS とは？ドイツ語しか話さない、コミュニティ発の Debian 系 Linux</title>
       <link>https://pc-freedom.net/linux/what-is-guideos/</link>
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-guideos/</guid>
+    </item>
+    <item>
+      <title>ボリビア発の Linux「PluriOS」とは？ 先住民の言葉で動くデスクトップと「フリーソフトウェア優先」の国</title>
+      <link>https://pc-freedom.net/linux/what-is-pluri-os/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-pluri-os/</guid>
     </item>
   </channel>
 </rss>
