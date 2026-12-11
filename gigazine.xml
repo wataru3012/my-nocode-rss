@@ -6,12 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 10 Dec 2026 06:31:25 +0000</lastBuildDate>
-    <item>
-      <title>Windows・Mac・Linux・AndroidでファイルやテキストをLAN・インターネット経由で共有できる「flipflop」を使ってみた</title>
-      <link>https://gigazine.net/news/20261126-flipflop/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261126-flipflop/</guid>
-    </item>
+    <lastBuildDate>Fri, 11 Dec 2026 08:19:03 +0000</lastBuildDate>
     <item>
       <title>YouTubeで広告が出たら自動的にページを再読み込みして広告を消すChrome拡張「YouTube Ad Punisher」</title>
       <link>https://gigazine.net/news/20261127-youtube-ad-punisher/</link>
@@ -206,6 +201,11 @@
       <title>Thunderbirdでメール作成や転送の前に差出人アドレスを必ず選ばせて誤送信を防ぐアドオン「Identity Chooser」</title>
       <link>https://gigazine.net/news/20261209-identity-chooser/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261209-identity-chooser/</guid>
+    </item>
+    <item>
+      <title>5000時間以上ある膨大なインターネットアーカイブのライブラリをテレビっぽく40チャンネルで24時間再生する「SPELUNKR」</title>
+      <link>https://gigazine.net/news/20261210-spelunkr/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261210-spelunkr/</guid>
     </item>
   </channel>
 </rss>
