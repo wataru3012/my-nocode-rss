@@ -6,12 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 08:17:59 +0000</lastBuildDate>
-    <item>
-      <title>Peppermint OS とは？ブラウザすら自分で選ぶ、軽量 Debian 系 Linux</title>
-      <link>https://pc-freedom.net/basic/what-is-peppermint-os/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/basic/what-is-peppermint-os/</guid>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 08:31:56 +0000</lastBuildDate>
     <item>
       <title>Garuda Linux とは？Arch 系を“全部盛り”にした、派手で実用的な Linux</title>
       <link>https://pc-freedom.net/basic/what-is-garuda-linux/</link>
@@ -186,6 +181,11 @@
       <title>ボリビア発の Linux「PluriOS」とは？ 先住民の言葉で動くデスクトップと「フリーソフトウェア優先」の国</title>
       <link>https://pc-freedom.net/linux/what-is-pluri-os/</link>
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-pluri-os/</guid>
+    </item>
+    <item>
+      <title>Adélie Linux とは？ Gentoo の「隣のペンギン」が目指す、musl で動く堅実な Linux</title>
+      <link>https://pc-freedom.net/linux/what-is-adelie-linux/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-adelie-linux/</guid>
     </item>
   </channel>
 </rss>

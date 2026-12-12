@@ -6,7 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 08:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 08:31:46 +0000</lastBuildDate>
     <item>
       <title>ポータブルゲーミングPCやUMPCなどが最大43%オフ。天空のBLACK FRIDAY</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2158100.html</link>
@@ -128,6 +128,11 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2159508.html</guid>
     </item>
     <item>
+      <title>新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid>
+    </item>
+    <item>
       <title>ユニットコム、GeForce RTXシリーズ2基搭載のワークステーション</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2160867.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2160867.html</guid>
@@ -188,6 +193,16 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162041.html</guid>
     </item>
     <item>
+      <title>約217万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</guid>
+    </item>
+    <item>
+      <title>M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も……</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</guid>
+    </item>
+    <item>
       <title>社外秘のデータをローカルAIで活用してみたら、想像以上に実用的だった</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/special/2159543.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2159543.html</guid>
@@ -228,66 +243,6 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2163035.html</guid>
     </item>
     <item>
-      <title>【レビュー】新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid>
-    </item>
-    <item>
-      <title>【特集】壊れた27型液晶モニターを0円で処分、梱包は40Lゴミ袋2枚で済んだ</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2160474.html</guid>
-    </item>
-    <item>
-      <title>【レビュー】約217万円のM5 Ultra搭載Mac Studio、ローカルAIの速さを実測</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162321.html</guid>
-    </item>
-    <item>
-      <title>消せないフォルダーの“犯人”が分かる！Windows 11が使用中アプリ名を表示へ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2162789.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2162789.html</guid>
-    </item>
-    <item>
-      <title>【レビュー】M5 Pro搭載Mac miniはM6より速いのか？意外な逆転も……</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</guid>
-    </item>
-    <item>
-      <title>読み上げの違和感がまた減った、漢字正答95%の「Irodori-TTS-v5-Small」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163601.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163601.html</guid>
-    </item>
-    <item>
-      <title>MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163635.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163635.html</guid>
-    </item>
-    <item>
-      <title>「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163822.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163822.html</guid>
-    </item>
-    <item>
-      <title>急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html</guid>
-    </item>
-    <item>
-      <title>7万円引き！MSIのRTX 5070 Ti搭載ゲーミングノートがAmazonセール中</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163870.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163870.html</guid>
-    </item>
-    <item>
-      <title>VRAM不足はこれで解決？AIの記憶を外に逃がす富士通の「ARC」技術</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163913.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163913.html</guid>
-    </item>
-    <item>
-      <title>PC閉じても作業継続。Google Workspaceに「Geminiエージェント」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163969.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163969.html</guid>
-    </item>
-    <item>
       <title>これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2163994.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163994.html</guid>
@@ -301,31 +256,6 @@
       <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2164046.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164046.html</guid>
-    </item>
-    <item>
-      <title>レノボの15.3型ノートPCが3万円引き！Amazonでオトク</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163889.html</guid>
-    </item>
-    <item>
-      <title>Ankerのモニタースタンド一体型USBドックが6,000円引き。Amazonセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163911.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163911.html</guid>
-    </item>
-    <item>
-      <title>Ankerの200W USB充電器が約4千円引き。Amazonセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163917.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163917.html</guid>
-    </item>
-    <item>
-      <title>おせちに飽きたら松屋もね！松屋の32食セットが7,644円引きでAmazonセール中</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2163937.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2163937.html</guid>
-    </item>
-    <item>
-      <title>Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html</guid>
     </item>
   </channel>
 </rss>

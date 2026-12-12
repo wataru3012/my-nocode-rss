@@ -6,22 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Fri, 11 Dec 2026 08:19:03 +0000</lastBuildDate>
-    <item>
-      <title>YouTubeで広告が出たら自動的にページを再読み込みして広告を消すChrome拡張「YouTube Ad Punisher」</title>
-      <link>https://gigazine.net/news/20261127-youtube-ad-punisher/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261127-youtube-ad-punisher/</guid>
-    </item>
-    <item>
-      <title>シンプルな構文で美しい図を自動生成する「D2」が進化、非営利化で独自レイアウトエンジンもオープンソース化</title>
-      <link>https://gigazine.net/news/20261127-d2/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261127-d2/</guid>
-    </item>
-    <item>
-      <title>無料で使えるブラウザベースのファイルマネージャー「FileBrowser Quantum」、超高速検索・複数ユーザー管理・アクセス制御・期限やパスワード付き共有・ファイルプレビュー・編集などができてローカルでセルフホスト可能</title>
-      <link>https://gigazine.net/news/20261128-filebrowser-quantum/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261128-filebrowser-quantum/</guid>
-    </item>
+    <lastBuildDate>Sat, 12 Dec 2026 08:32:56 +0000</lastBuildDate>
     <item>
       <title>1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー</title>
       <link>https://gigazine.net/news/20261128-google-fitbit-edge-review/</link>
@@ -206,6 +191,21 @@
       <title>5000時間以上ある膨大なインターネットアーカイブのライブラリをテレビっぽく40チャンネルで24時間再生する「SPELUNKR」</title>
       <link>https://gigazine.net/news/20261210-spelunkr/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261210-spelunkr/</guid>
+    </item>
+    <item>
+      <title>Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」</title>
+      <link>https://gigazine.net/news/20261211-openwhispr/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261211-openwhispr/</guid>
+    </item>
+    <item>
+      <title>無料で日本語の文章をAIコーディングエージェントに執筆意図と文機能つきで一文ずつ執筆・レビューさせるスキルと閲覧アプリ「tsuzuri」</title>
+      <link>https://gigazine.net/news/20261212-tsuzuri/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261212-tsuzuri/</guid>
+    </item>
+    <item>
+      <title>折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた</title>
+      <link>https://gigazine.net/news/20261212-apple-iphone-duo-split-view/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261212-apple-iphone-duo-split-view/</guid>
     </item>
   </channel>
 </rss>
