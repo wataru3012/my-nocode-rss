@@ -6,17 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sat, 12 Dec 2026 08:32:56 +0000</lastBuildDate>
-    <item>
-      <title>1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー</title>
-      <link>https://gigazine.net/news/20261128-google-fitbit-edge-review/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261128-google-fitbit-edge-review/</guid>
-    </item>
-    <item>
-      <title>組み立て済みPCをパーツごとに価格表示しおトクかどうか自動判定してくれるサイト「PC Deal Check」</title>
-      <link>https://gigazine.net/news/20261128-pc-deal-check/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261128-pc-deal-check/</guid>
-    </item>
+    <lastBuildDate>Sun, 13 Dec 2026 06:42:41 +0000</lastBuildDate>
     <item>
       <title>無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応</title>
       <link>https://gigazine.net/news/20261129-spotatui/</link>
@@ -206,6 +196,16 @@
       <title>折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた</title>
       <link>https://gigazine.net/news/20261212-apple-iphone-duo-split-view/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261212-apple-iphone-duo-split-view/</guid>
+    </item>
+    <item>
+      <title>3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー</title>
+      <link>https://gigazine.net/news/20261212-anker-nano-universal-charger/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261212-anker-nano-universal-charger/</guid>
+    </item>
+    <item>
+      <title>無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能</title>
+      <link>https://gigazine.net/news/20261213-stalwart/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261213-stalwart/</guid>
     </item>
   </channel>
 </rss>
