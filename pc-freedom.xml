@@ -6,7 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 06:41:38 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:53:35 +0000</lastBuildDate>
     <item>
       <title>Garuda Linux とは？Arch 系を“全部盛り”にした、派手で実用的な Linux</title>
       <link>https://pc-freedom.net/basic/what-is-garuda-linux/</link>
@@ -128,11 +128,6 @@
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-vinari-os/</guid>
     </item>
     <item>
-      <title>NuTyX とは？ LFS 生まれの Linux を入れてみたら、難関はインストールより日本語化だった</title>
-      <link>https://pc-freedom.net/today_pc_story/what-is-nutyx/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/today_pc_story/what-is-nutyx/</guid>
-    </item>
-    <item>
       <title>Endless OS とは？「壊れない Linux」を VirtualBox で試したら、日本語の壁は思わぬ場所にありました</title>
       <link>https://pc-freedom.net/today_pc_story/what-is-endless-os/</link>
       <guid isPermaLink="false">https://pc-freedom.net/today_pc_story/what-is-endless-os/</guid>
@@ -186,6 +181,11 @@
       <title>Adélie Linux とは？ Gentoo の「隣のペンギン」が目指す、musl で動く堅実な Linux</title>
       <link>https://pc-freedom.net/linux/what-is-adelie-linux/</link>
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-adelie-linux/</guid>
+    </item>
+    <item>
+      <title>トルコ発の独立系 Linux「Milis Linux」とは？ ゼロから組まれた“国民の OS”を試したら、日本語の壁が高かった</title>
+      <link>https://pc-freedom.net/linux/what-is-milis-linux/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-milis-linux/</guid>
     </item>
   </channel>
 </rss>

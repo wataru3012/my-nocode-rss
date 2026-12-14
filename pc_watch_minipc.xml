@@ -6,17 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 06:41:29 +0000</lastBuildDate>
-    <item>
-      <title>ポータブルゲーミングPCやUMPCなどが最大43%オフ。天空のBLACK FRIDAY</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2158100.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2158100.html</guid>
-    </item>
-    <item>
-      <title>4:3液晶の縦型Androidゲーム機「KONKR Pocket BLOCK」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2158302.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2158302.html</guid>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 06:53:26 +0000</lastBuildDate>
     <item>
       <title>機種変更時の「LINE」移行手順を解説、旧機種のトーク履歴も移すには……</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2158403.html</link>
@@ -228,6 +218,26 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2163035.html</guid>
     </item>
     <item>
+      <title>これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2163994.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163994.html</guid>
+    </item>
+    <item>
+      <title>白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164005.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164005.html</guid>
+    </item>
+    <item>
+      <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164046.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164046.html</guid>
+    </item>
+    <item>
+      <title>RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL∞の2モデル</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/special/2163897.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2163897.html</guid>
+    </item>
+    <item>
       <title>【レビュー】新しいM6 MacBook Pro、画像生成10枚でM5 Airより12分速かった</title>
       <link>https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2160648.html</guid>
@@ -253,41 +263,6 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/hothot/2162555.html</guid>
     </item>
     <item>
-      <title>PC閉じても作業継続。Google Workspaceに「Geminiエージェント」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163969.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163969.html</guid>
-    </item>
-    <item>
-      <title>これからのノートPCは24時間働き続ける同僚に。HPが掲げるハイブリッドAI戦略</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2163994.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2163994.html</guid>
-    </item>
-    <item>
-      <title>白いゲーミングノートで授業もゲームも、パソコン工房「LEVELθ」が14万円台から</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164005.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164005.html</guid>
-    </item>
-    <item>
-      <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164046.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164046.html</guid>
-    </item>
-    <item>
-      <title>頼む前に動くAIを3つ並べて試しました！ Claude Duet、dots、Museを動画で“ガチ比較”</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164257.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164257.html</guid>
-    </item>
-    <item>
-      <title>「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html</guid>
-    </item>
-    <item>
-      <title>Opus 5.5とGemini 4 Neon超え「GPT-6.3 Astra」登場</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164296.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164296.html</guid>
-    </item>
-    <item>
       <title>若者は知らないかもしれない、おじさんおすすめのフリーソフト</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/readitnow/2164300.html</guid>
@@ -303,29 +278,69 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164299.html</guid>
     </item>
     <item>
-      <title>Google TV内蔵プロジェクタが約8千円引き。2,500lmでHDR10+にも対応</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164040.html</guid>
+      <title>同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html</guid>
     </item>
     <item>
-      <title>4割引で1万円台に！ASUSの270Hzゲーミングモニター。Amazonタイムセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164267.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164267.html</guid>
+      <title>30万円台でVRAM 32GBのArc Pro B70、NAS全文検索で価値を検証</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</guid>
     </item>
     <item>
-      <title>ASUSの180Hz対応34型湾曲モニターが約1万7千円引き！Amazonセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164277.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164277.html</guid>
+      <title>GMKtecのRyzen搭載ミニPCがAmazonで約1万9千円オフ</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164402.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164402.html</guid>
     </item>
     <item>
-      <title>87gのメガネに最大100インチ相当の画面、ASUSのスマートグラスが6,490円引き</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164293.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164293.html</guid>
+      <title>JPRSの一部サーバー証明書が12月19日から順次失効。セコムの番号生成に不備</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164403.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164403.html</guid>
+    </item>
+    <item>
+      <title>GoogleドライブでHTMLを表示可能に。Googleサイトでの編集も</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164456.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164456.html</guid>
+    </item>
+    <item>
+      <title>歌入り10分の曲をVRAM 8GBで作れる、ACE Music V1 Flash公開</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164501.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164501.html</guid>
+    </item>
+    <item>
+      <title>80Whで最大24時間！8型携帯ゲーミングPC「Predator Atlas 8」</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164560.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164560.html</guid>
+    </item>
+    <item>
+      <title>Muse、応答しろ！ずっと「ウォーミングアップ中」で障害発生か</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164573.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164573.html</guid>
     </item>
     <item>
       <title>有機ELが2万7,927円引き！ASUSの240Hzモニターがお得。Amazonセール</title>
       <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164294.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164294.html</guid>
+    </item>
+    <item>
+      <title>REGZAの23.8型モニターが5千円引きで1万2,800円に！ゲーミングもお買い得</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164397.html</guid>
+    </item>
+    <item>
+      <title>10万円オーバーのオフ！1,120gのRyzen AIモバイルノートが超特価に</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164405.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164405.html</guid>
+    </item>
+    <item>
+      <title>32GBメモリ/1TB SSDのGeForce RTX 5060ゲーミングノートが5万円オフ</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164413.html</guid>
+    </item>
+    <item>
+      <title>15.6型モバイルモニターが保護カバー付きで6,999円！</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164424.html</guid>
     </item>
   </channel>
 </rss>

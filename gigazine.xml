@@ -6,17 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Sun, 13 Dec 2026 06:42:41 +0000</lastBuildDate>
-    <item>
-      <title>無料でターミナルでもデスクトップでも動くRust製の音楽プレイヤー「spotatui」、YouTubeやローカル音源・ネットラジオを1つの再生キューに統合できSpotifyにも対応</title>
-      <link>https://gigazine.net/news/20261129-spotatui/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261129-spotatui/</guid>
-    </item>
-    <item>
-      <title>無料でお得なミニPCを自動的に発見できる「Mini PC Finder」</title>
-      <link>https://gigazine.net/news/20261129-mini-pc-finder/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261129-mini-pc-finder/</guid>
-    </item>
+    <lastBuildDate>Mon, 14 Dec 2026 06:54:33 +0000</lastBuildDate>
     <item>
       <title>Google初の純正トラッカータグ「Google Pixel Tag」実機レビュー</title>
       <link>https://gigazine.net/news/20261129-google-pixel-tag/</link>
@@ -206,6 +196,16 @@
       <title>無料でMicrosoft Exchangeの代替として使えるメールサーバー「Stalwart」、IMAP・JMAP・SMTP・CalDAV・CardDAV・WebDAVに対応しセルフホスト可能</title>
       <link>https://gigazine.net/news/20261213-stalwart/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261213-stalwart/</guid>
+    </item>
+    <item>
+      <title>ローカルで実行可能な音楽生成AI「ACE Music v1 Flash」が登場したので使ってみた、商用モデルを超える性能で日本語ボーカル付き楽曲を数秒で作成可能</title>
+      <link>https://gigazine.net/news/20261214-ace-music-v1-flash/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261214-ace-music-v1-flash/</guid>
+    </item>
+    <item>
+      <title>折りたたみスマホ「iPhone Duo」のカメラを使ってみた、背面カメラでの自撮りや2画面を活用した撮影が可能</title>
+      <link>https://gigazine.net/news/20261214-apple-iphone-duo-camera/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261214-apple-iphone-duo-camera/</guid>
     </item>
   </channel>
 </rss>
