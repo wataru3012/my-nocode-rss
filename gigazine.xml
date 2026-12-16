@@ -6,12 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 07:51:38 +0000</lastBuildDate>
-    <item>
-      <title>PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる</title>
-      <link>https://gigazine.net/news/20261201-meltype/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261201-meltype/</guid>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 23:19:27 +0000</lastBuildDate>
     <item>
       <title>いちいちスマホのアプリを表示する手間が消え超ラクラクになるスマートリモコン「SwitchBot ハブ4」で手元の家電を音声操作してみたよレビュー</title>
       <link>https://gigazine.net/news/20261202-switchbot-hub4/</link>
@@ -206,6 +201,11 @@
       <title>MetaのパーソナルAIエージェント「Muse」のWindowsネイティブアプリがついに登場、PC上のファイル編集やアプリの操作も可能</title>
       <link>https://gigazine.net/news/20261216-meta-muse-for-windows/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261216-meta-muse-for-windows/</guid>
+    </item>
+    <item>
+      <title>AIの成果物を公開・バージョン管理できるセルフホスト型プラットフォーム「Open Artifacts」、Cloudflare Workers上で複数人での共有も可能</title>
+      <link>https://gigazine.net/news/20261216-open-artifacts/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261216-open-artifacts/</guid>
     </item>
   </channel>
 </rss>

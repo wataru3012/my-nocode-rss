@@ -6,12 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Wed, 16 Dec 2026 07:50:37 +0000</lastBuildDate>
-    <item>
-      <title>山田涼介×Crazy Raccoonの木目調PC、今度は14型ノートが登場</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2159104.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2159104.html</guid>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 23:18:15 +0000</lastBuildDate>
     <item>
       <title>GIGABYTE、RTX Spark搭載の1.1LミニPC「AI TOP AERO」</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2159177.html</link>
@@ -233,6 +228,16 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164873.html</guid>
     </item>
     <item>
+      <title>電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html</guid>
+    </item>
+    <item>
+      <title>初めてのゲーミングノートはこれがいい。DLSS対応なら重量級ゲームも100fps超え</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/special/2163978.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2163978.html</guid>
+    </item>
+    <item>
       <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2164046.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164046.html</guid>
@@ -256,21 +261,6 @@
       <title>【特集】30万円台でVRAM 32GBのArc Pro B70、NAS全文検索で価値を検証</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</guid>
-    </item>
-    <item>
-      <title>電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html</guid>
-    </item>
-    <item>
-      <title>HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2165121.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165121.html</guid>
-    </item>
-    <item>
-      <title>経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html</guid>
     </item>
     <item>
       <title>ついに「Muse」がWindows上陸。PCの操作まで任せられる</title>
@@ -306,6 +296,21 @@
       <title>最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2165369.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165369.html</guid>
+    </item>
+    <item>
+      <title>AI時代のセキュリティと半導体ニーズに応え続けるインテル</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165378.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165378.html</guid>
+    </item>
+    <item>
+      <title>出力トークンは0円！判定特化AI「Gemini Decision 2」登場</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165421.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165421.html</guid>
+    </item>
+    <item>
+      <title>1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165435.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165435.html</guid>
     </item>
     <item>
       <title>RTX 5060搭載ゲーミングノートが約5万8千円引き。Amazonセール</title>
