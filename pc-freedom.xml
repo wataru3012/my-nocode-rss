@@ -6,7 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 13:07:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:50:42 +0000</lastBuildDate>
     <item>
       <title>OpenMandriva Lx とは？Mandriva の血を引く、Clang ビルドの独立系 RPM Linux</title>
       <link>https://pc-freedom.net/basic/what-is-openmandriva-lx/</link>
@@ -128,11 +128,6 @@
       <guid isPermaLink="false">https://pc-freedom.net/today_pc_story/what-is-nutyx/</guid>
     </item>
     <item>
-      <title>Endless OS とは？「壊れない Linux」を VirtualBox で試したら、日本語の壁は思わぬ場所にありました</title>
-      <link>https://pc-freedom.net/today_pc_story/what-is-endless-os/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/today_pc_story/what-is-endless-os/</guid>
-    </item>
-    <item>
       <title>ReactOS とは？ 30 年かけて Windows を作り直すオープンソース OS を試してみた</title>
       <link>https://pc-freedom.net/microsoft/windows/what-is-reactos/</link>
       <guid isPermaLink="false">https://pc-freedom.net/microsoft/windows/what-is-reactos/</guid>
@@ -186,6 +181,11 @@
       <title>トルコ発の独立系 Linux「Milis Linux」とは？ ゼロから組まれた“国民の OS”を試したら、日本語の壁が高かった</title>
       <link>https://pc-freedom.net/linux/what-is-milis-linux/</link>
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-milis-linux/</guid>
+    </item>
+    <item>
+      <title>openEuler とは？ Huawei 発・中国のデジタル基盤を支える Linux を入れて、日本語入力の壁にぶつかった話</title>
+      <link>https://pc-freedom.net/linux/what-is-openeuler/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-openeuler/</guid>
     </item>
   </channel>
 </rss>

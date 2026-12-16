@@ -6,27 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Tue, 15 Dec 2026 13:06:54 +0000</lastBuildDate>
-    <item>
-      <title>36万円でも後悔なし！AirからiPhone Duoへ、ただし左利きには試練</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/kaimono/2158005.html</guid>
-    </item>
-    <item>
-      <title>これくらいがちょうどいい、ほぼ無音のRyzen AI 7 450ミニPC</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2158535.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2158535.html</guid>
-    </item>
-    <item>
-      <title>ASUS、14型で約1.2kgアルミ削り出しボディの14型ビジネスノート</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2158885.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2158885.html</guid>
-    </item>
-    <item>
-      <title>マウス、インテリアになじむ白いミニPC「mouse CA」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2158984.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2158984.html</guid>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 07:50:37 +0000</lastBuildDate>
     <item>
       <title>山田涼介×Crazy Raccoonの木目調PC、今度は14型ノートが登場</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2159104.html</link>
@@ -238,9 +218,19 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164520.html</guid>
     </item>
     <item>
+      <title>ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html</guid>
+    </item>
+    <item>
       <title>ThinkPadが43%オフなど！冬セールでモバイルノートやゲーミングPCがお買い得</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/special/2164753.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2164753.html</guid>
+    </item>
+    <item>
+      <title>レノボ、4台連結も可能なRyzen AI Max+搭載のローカルAI向けミニPC</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164873.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164873.html</guid>
     </item>
     <item>
       <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
@@ -268,79 +258,79 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</guid>
     </item>
     <item>
-      <title>ソニー時代のVAIOもゴミ袋2枚で捨てられた。窓口は今もソニーだった</title>
-      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2164450.html</guid>
+      <title>電池14時間、価格は20万円切り。約1.2kgのASUS ExpertBook A7</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/short-review/2165109.html</guid>
     </item>
     <item>
-      <title>SSDが足りないからHDDが売れる、2026年はPC向け3.5インチも14.5%増</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/semicon/2164522.html</guid>
+      <title>HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165121.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165121.html</guid>
     </item>
     <item>
-      <title>IBMと米商務省が20億ドル投じる量子チップ専用ファウンドリ「Anderon」とは</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164713.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164713.html</guid>
+      <title>経営難のゲームセンターは「宣伝費」、闘劇の松田氏が30年大会を続ける理由</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/esports_team/2160618.html</guid>
     </item>
     <item>
-      <title>PC操作も得意になった「DeepSeek-V4.1-Flash-1214」無償公開</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164768.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164768.html</guid>
+      <title>ついに「Muse」がWindows上陸。PCの操作まで任せられる</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165136.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165136.html</guid>
     </item>
     <item>
-      <title>触覚フィードバックや起動処理の軽量化など、PowerToys開発プレビュー版</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164815.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164815.html</guid>
+      <title>マウス、GeForce RTX 5070搭載で約1.58kgの軽量ゲーミングノート</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165219.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165219.html</guid>
     </item>
     <item>
-      <title>ChatGPTがMacをリアルタイム操作する「Skydive」、従来比10倍超の速さ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164839.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164839.html</guid>
+      <title>デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165261.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165261.html</guid>
     </item>
     <item>
-      <title>レノボ、4台連結も可能なRyzen AI Max+搭載のローカルAI向けミニPC</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164873.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164873.html</guid>
+      <title>2026年PC Watch年末座談会を12月21日20時より生配信！</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165310.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165310.html</guid>
     </item>
     <item>
-      <title>Google、予定管理や買い物など日々のタスクを代行する「Gemini agent」</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164946.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164946.html</guid>
+      <title>3万円台で筆圧1万6千段階の液タブ、HUION「Kamvas 12(Gen 3)」</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165318.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165318.html</guid>
     </item>
     <item>
-      <title>次期Windows Insider、レガシーBIOSで起動不可に。2027年1月から</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2165012.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165012.html</guid>
+      <title>Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165336.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165336.html</guid>
     </item>
     <item>
-      <title>CORSAIR製水冷クーラー「NAUTILUS II RS」に液漏れのおそれ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2165028.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165028.html</guid>
+      <title>最大128GB、PALITがNVIDIA RTX Spark N1XミニPCを発表</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165369.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165369.html</guid>
     </item>
     <item>
-      <title>メモリ24GBのRyzen 5搭載ミニPCが1万5千円引き。Amazonセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164774.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164774.html</guid>
+      <title>RTX 5060搭載ゲーミングノートが約5万8千円引き。Amazonセール</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165183.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165183.html</guid>
     </item>
     <item>
-      <title>10.9型Androidタブレットが約3千円引き。1万円台のものも！Amazonセール</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164783.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164783.html</guid>
+      <title>2万5,100円引き！ASUSの16型ノートPCがAmazonセール中</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165188.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165188.html</guid>
     </item>
     <item>
-      <title>乾電池で最大280時間駆動のRazer製ゲーミングマウスが約1,500円オフ</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164792.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164792.html</guid>
+      <title>OPPOの折りたたみスマホが約2万円引きでAmazonセール中</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165197.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165197.html</guid>
     </item>
     <item>
-      <title>レグザの65型4K液晶TVが2万円引き！Amazonセール中</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164810.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164810.html</guid>
+      <title>容量2TBの内蔵SSDが4,998円引き。Amazonセール</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165198.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165198.html</guid>
     </item>
     <item>
-      <title>683円引きで1杯約16円！ドトールのインスタントコーヒー100杯分</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2164819.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2164819.html</guid>
+      <title>バナナ味のUMATEINホエイプロテインがAmazonクーポンで1,644円引き！</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165202.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165202.html</guid>
     </item>
   </channel>
 </rss>
