@@ -6,32 +6,7 @@
     <description>gigazine</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 20:54:38 +0000</lastBuildDate>
-    <item>
-      <title>ファイルを圧縮すると逆にサイズが大きくなる逆圧縮ツール「Evihcra」</title>
-      <link>https://gigazine.net/news/20261203-evihcra/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261203-evihcra/</guid>
-    </item>
-    <item>
-      <title>【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー</title>
-      <link>https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/</guid>
-    </item>
-    <item>
-      <title>Sakana AIがスマホアプリ「Sakana AIアプリ」をリリースしたので使ってみた</title>
-      <link>https://gigazine.net/news/20261203-sakana-ai-app/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261203-sakana-ai-app/</guid>
-    </item>
-    <item>
-      <title>ザンギエフのダブルラリアットやジュリの天穿輪をPCウィンドウにお見舞いできる「Desktop Mate」のスト6コラボDLC第2弾を使ってみたレビュー</title>
-      <link>https://gigazine.net/news/20261203-desktop-mate-zangief-juri-dlc/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261203-desktop-mate-zangief-juri-dlc/</guid>
-    </item>
-    <item>
-      <title>ウェブブラウザ内でLinuxデスクトップを起動できる「unkernel」が登場、LinuxカーネルをWebAssemblyにコンパイル</title>
-      <link>https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261203-unkernel-browser-linux-webassembly/</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 20:56:12 +0000</lastBuildDate>
     <item>
       <title>無料の二要素認証アプリ「Ente Auth」でSteamの認証コードを生成したり認証コードを一時的に共有したりしてみた</title>
       <link>https://gigazine.net/news/20261203-ente-auth-ios-steam/</link>
@@ -188,6 +163,11 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261216-open-artifacts/</guid>
     </item>
     <item>
+      <title>【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】</title>
+      <link>https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/</guid>
+    </item>
+    <item>
       <title>ComfyUI開発企業が初の独自開発モデル「Comfy Tatami」を公開、3DCGやゲーム制作に役立つPBRマテリアルをローカルで生成可能</title>
       <link>https://gigazine.net/news/20261217-comfy-tatami/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261217-comfy-tatami/</guid>
@@ -198,14 +178,34 @@
       <guid isPermaLink="false">https://gigazine.net/news/20261217-pwned-rewind/</guid>
     </item>
     <item>
-      <title>【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】</title>
-      <link>https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/</link>
-      <guid isPermaLink="false">https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/</guid>
-    </item>
-    <item>
       <title>複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計</title>
       <link>https://gigazine.net/news/20261217-orca/</link>
       <guid isPermaLink="false">https://gigazine.net/news/20261217-orca/</guid>
+    </item>
+    <item>
+      <title>Blueskyで書き間違えた投稿の編集が可能に＆編集履歴も確認可能に</title>
+      <link>https://gigazine.net/news/20261218-bluesky-edit/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261218-bluesky-edit/</guid>
+    </item>
+    <item>
+      <title>予測不可能な原子核の崩壊を観測して乱数をリアルタイムで生成するウェブサイト「random」が登場</title>
+      <link>https://gigazine.net/news/20261218-radioactive-decay-true-random/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261218-radioactive-decay-true-random/</guid>
+    </item>
+    <item>
+      <title>14インチノートPCで世界最軽量の「FMV Note U(UX-L3B)」実機フォトレビュー、小型軽量ACアダプタを合わせても約770g</title>
+      <link>https://gigazine.net/news/20261218-fmv-note-u/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261218-fmv-note-u/</guid>
+    </item>
+    <item>
+      <title>GoogleとBingのAI概要をブロックするブラウザ拡張機能「Just the Links」レビュー、電子フロンティア財団が作ったオープンソースの無料アドオン</title>
+      <link>https://gigazine.net/news/20261218-just-the-links/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261218-just-the-links/</guid>
+    </item>
+    <item>
+      <title>Firebase Local Emulator Suiteの高速な代替ツール「Firenook」、SDK・ポートはそのまま使えて公式計測では書き込み速度約40倍・メモリ使用量約10分の1</title>
+      <link>https://gigazine.net/news/20261218-firenook/</link>
+      <guid isPermaLink="false">https://gigazine.net/news/20261218-firenook/</guid>
     </item>
   </channel>
 </rss>

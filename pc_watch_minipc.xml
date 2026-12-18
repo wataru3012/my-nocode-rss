@@ -6,12 +6,7 @@
     <description>PC Watch ミニPCニュース</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 20:53:28 +0000</lastBuildDate>
-    <item>
-      <title>macOS 27「写真」が進化、撮影後にAIで画角や視点を変更可能に！</title>
-      <link>https://pc.watch.impress.co.jp/docs/column/macinfo/2159075.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/macinfo/2159075.html</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 20:55:02 +0000</lastBuildDate>
     <item>
       <title>1世代飛ばしたM6 iMac、4K書き出し時間がM4から4割減</title>
       <link>https://pc.watch.impress.co.jp/docs/column/hothot/2158504.html</link>
@@ -193,11 +188,6 @@
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164005.html</guid>
     </item>
     <item>
-      <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
-      <link>https://pc.watch.impress.co.jp/docs/news/2164046.html</link>
-      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164046.html</guid>
-    </item>
-    <item>
       <title>RTX 5060 Tiか5070 Tiか、差は18万5千円。パソコン工房 LEVEL∞の2モデル</title>
       <link>https://pc.watch.impress.co.jp/docs/topic/special/2163897.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2163897.html</guid>
@@ -256,6 +246,111 @@
       <title>Core Ultra 5/7搭載の14/15.6型ビジネスノート、日本エイサーから</title>
       <link>https://pc.watch.impress.co.jp/docs/news/2165693.html</link>
       <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165693.html</guid>
+    </item>
+    <item>
+      <title>エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/special/2156696.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/special/2156696.html</guid>
+    </item>
+    <item>
+      <title>展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2164046.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2164046.html</guid>
+    </item>
+    <item>
+      <title>【特集】急ぎのメールに最速で気づくのは？Claude Duet・dots・Museを同条件で検証</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2163342.html</guid>
+    </item>
+    <item>
+      <title>【レビュー】「これ何用？」のケーブル地獄を終わらせた。2,980円の小型ラベルプリンタが便利すぎた</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/yajiuma-mini-review/2164276.html</guid>
+    </item>
+    <item>
+      <title>【コラム】同じQwen4-35B-A3Bでも速度13倍差！推論エンジン5本を実測</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/nishikawa/2164305.html</guid>
+    </item>
+    <item>
+      <title>【特集】30万円台でVRAM 32GBのArc Pro B70、NAS全文検索で価値を検証</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2164365.html</guid>
+    </item>
+    <item>
+      <title>MicronとApple、米国初のLPDDR5Xメモリ製造に向けて協業</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165755.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165755.html</guid>
+    </item>
+    <item>
+      <title>投稿931件で過去最多。TSMCが「A14」技術を公表したIEDM 2026開幕</title>
+      <link>https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/column/semicon/2165866.html</guid>
+    </item>
+    <item>
+      <title>生成AIを一括オフ。PhotoshopやLightroomに新設定が追加</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165870.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165870.html</guid>
+    </item>
+    <item>
+      <title>SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり</title>
+      <link>https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html</guid>
+    </item>
+    <item>
+      <title>NVIDIAと組んだ「Mistral 5」、Nanoでも95Bで594B級を上回る</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165899.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165899.html</guid>
+    </item>
+    <item>
+      <title>言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165938.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165938.html</guid>
+    </item>
+    <item>
+      <title>Windows 11更新時にエラー発生の可能性。99%で失敗することも</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2166005.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2166005.html</guid>
+    </item>
+    <item>
+      <title>VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2165937.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2165937.html</guid>
+    </item>
+    <item>
+      <title>メモリとNANDのスポットが下落。NANDは1年前より安く</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2166043.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2166043.html</guid>
+    </item>
+    <item>
+      <title>Museと会話しながらタスクを進められる「ボイスモード」、日本でも利用可能に</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/2166197.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/2166197.html</guid>
+    </item>
+    <item>
+      <title>Ryzen 5搭載ミニPCが約2万2千円引き！AmazonクリスマスSale</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165902.html</guid>
+    </item>
+    <item>
+      <title>Office付き14型OLEDノートが約3万円引き！AmazonクリスマスSale</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165905.html</guid>
+    </item>
+    <item>
+      <title>HHKB Professional HYBRIDが約4,500円引き！AmazonクリスマスSale</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165918.html</guid>
+    </item>
+    <item>
+      <title>Edifierのゲーミングスピーカーが約1万1千円引き。AmazonクリスマスSale</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165928.html</guid>
+    </item>
+    <item>
+      <title>約2千円引き！アサヒのプレデターエナジーがAmazonクリスマスSaleでオトク</title>
+      <link>https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html</link>
+      <guid isPermaLink="false">https://pc.watch.impress.co.jp/docs/news/todays_sales/2165949.html</guid>
     </item>
   </channel>
 </rss>

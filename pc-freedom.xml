@@ -6,12 +6,7 @@
     <description>PC-Freedom</description>
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
-    <lastBuildDate>Thu, 17 Dec 2026 20:53:37 +0000</lastBuildDate>
-    <item>
-      <title>Pop!_OS とは？Ubuntu との違い、日本語入力、COSMIC の特徴を解説</title>
-      <link>https://pc-freedom.net/basic/what-is-pop_os/</link>
-      <guid isPermaLink="false">https://pc-freedom.net/basic/what-is-pop_os/</guid>
-    </item>
+    <lastBuildDate>Fri, 18 Dec 2026 20:55:12 +0000</lastBuildDate>
     <item>
       <title>Bazzite とは？普通の PC をゲーム機のように使えるゲーミング Linux</title>
       <link>https://pc-freedom.net/basic/wha-is-bazzite/</link>
@@ -186,6 +181,11 @@
       <title>openEuler とは？ Huawei 発・中国のデジタル基盤を支える Linux を入れて、日本語入力の壁にぶつかった話</title>
       <link>https://pc-freedom.net/linux/what-is-openeuler/</link>
       <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-openeuler/</guid>
+    </item>
+    <item>
+      <title>【thinSTATION とは？】古い PC を「サーバーへの窓口」に変えるシンクライアント OS を初見で触ってみた</title>
+      <link>https://pc-freedom.net/linux/what-is-thinstation/</link>
+      <guid isPermaLink="false">https://pc-freedom.net/linux/what-is-thinstation/</guid>
     </item>
   </channel>
 </rss>
